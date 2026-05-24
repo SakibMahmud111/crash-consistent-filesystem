@@ -1,0 +1,8 @@
+# Ignore compiled binaries without extensions
+mkfs
+validator
+journal
+
+# Ignore system specific or temporary files
+.DS_Store
+*.o
